@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fdf9fd;
+}
+.card {
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(135deg, #ffc1cc, #d8b7dd, #a3d5ff);
+    position: relative;
+    overflow: hidden;
+    padding: 20px;
+}
+.ball {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    animation: Yooo 2s infinite ease-in-out;
+}
+@keyframes Yooo {
+    0%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    50% {
+        transform: translateX(-50%) translateY(-100px);
+    }
+}
+
+    </style>
+</head>
+<body>
+    <di v class="card">
+        <div class="ball"></div>
+    </div>
+</body>
+</html>
